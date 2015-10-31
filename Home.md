@@ -73,3 +73,5 @@ TT deagle
 |ump45|
 |usp_silencer|
 |xm1014|
+
+<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
