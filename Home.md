@@ -74,4 +74,8 @@ TT deagle
 |usp_silencer|
 |xm1014|
 
-<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
+### Cvar
+
+#### `buyzone_disable` "1" - Buyzone Remove/Disable 
+* 1 - Disable/Remove 
+* 0 - Enable/Not Remove .
