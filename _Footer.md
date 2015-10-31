@@ -1,0 +1,1 @@
+[<img src="http://i.imgur.com/mia9anp.gif">](http://google.com.au/)
